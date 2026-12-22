@@ -1,6 +1,6 @@
 # Hi, I'm Aman
 
-I build the tools that make AI agents safe to run: sandboxes, undo, and browsers that can't be tricked by hidden text.
+I build the tools that make AI agents safe to run: sandboxes, undo, and a browser that strips hidden instructions out of web pages.
 
 **Open to AI engineer and agent infrastructure roles.** Delhi NCR or remote, happy to work US hours.
 [ixchio.site](https://ixchio.site) · [LinkedIn](https://www.linkedin.com/in/amanxxpandey) · [X](https://x.com/ixchio)
