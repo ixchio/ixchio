@@ -1,33 +1,29 @@
-# Hi, I'm Aman
+<p align="center"><a href="https://ixchio.site"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/hero-m.svg"><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/hero.svg" width="100%" alt="A 13 second anime opening. ixchio: I build the tools that make AI agents safe to run."></picture></a></p>
 
-I build the tools that make AI agents safe to run: sandboxes, undo, and a browser that strips hidden instructions out of web pages.
+### Aman, AI agent engineer
+
+**The plot so far:** agents can do real work, but nobody dares to leave them alone. So I keep building what they are missing: a sandbox, an undo, a browser that strips hidden orders out, and a replay. At QubicSquare, as founding AI engineer, I took model routing failures from 15% to under 2%.
 
 **Open to AI engineer and agent infrastructure roles.** Delhi NCR or remote, happy to work US hours.
 [ixchio.site](https://ixchio.site) · [LinkedIn](https://www.linkedin.com/in/amanxxpandey) · [X](https://x.com/ixchio)
 
-[![nakedbox: a box boots, 36 boxes start in one click, and an agent's rm -rf is undone](https://raw.githubusercontent.com/ixchio/nakedbox/main/assets/demo.gif)](https://github.com/ixchio/nakedbox)
+<p align="center">
+<a href="https://github.com/ixchio/nakedbox"><picture><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/p1.svg" width="415" alt="nakedbox: A whole Linux computer for your agent, in one 7 MB file. Every step can be undone."></picture></a>
+<a href="https://github.com/ixchio/agent-vcr"><picture><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/p2.svg" width="415" alt="agent-vcr: Ctrl+Z for coding agents. Brings back files, git history and Postgres rows."></picture></a>
+<a href="https://github.com/ixchio/nakedeye"><picture><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/p3.svg" width="415" alt="nakedeye: A browser for agents, under 2 MB. Strips hidden prompt injections before the model reads the page."></picture></a>
+<a href="https://github.com/ixchio/terx"><picture><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/p4.svg" width="415" alt="terx: Records a browser task once, then replays it with no model call. Stops if the page changed."></picture></a>
+</p>
 
-## What I've built
+<details>
+<summary><b>Watch it for real: nakedbox boots, then undoes an rm -rf</b></summary>
+<br>
+<a href="https://github.com/ixchio/nakedbox"><img src="https://raw.githubusercontent.com/ixchio/nakedbox/main/assets/demo.gif" width="100%" alt="nakedbox: a box boots, 36 boxes start in one click, and an agent's rm -rf is undone"></a>
+</details>
 
-| Project | What it does |
-|---|---|
-| **[nakedbox](https://github.com/ixchio/nakedbox)** | A whole Linux computer for an AI agent in one 7 MB file. Runs any Docker image without Docker, and every step can be undone. Rust. [Try it in your browser](https://ixchio.github.io/nakedbox/) |
-| **[agent-vcr](https://github.com/ixchio/agent-vcr)** | Ctrl+Z for coding agents. Brings back files, git history and local Postgres rows after a bad command. Python, `pipx install ai-agent-vcr` |
-| **[nakedeye](https://github.com/ixchio/nakedeye)** | A browser for agents, under 2 MB, that strips hidden prompt injections. Rust. [Live demo](https://ixchio.github.io/nakedeye/) |
-| **[terx](https://github.com/ixchio/terx)** | Records a browser task once, then replays it with no model call. Refuses when the page has changed. Python, `pip install terx` |
+<p align="center"><a href="https://github.com/search?q=author%3Aixchio+type%3Apr+is%3Amerged+-user%3Aixchio+-user%3Avibeixchio&type=pullrequests"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/merged-m.svg"><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/merged.svg" width="100%" alt="Staff credits: 29 pull requests merged in 12 outside projects"></picture></a></p>
 
-## Merged into other people's projects
+**Good ones to open first:** OpenHands [file locking for the event log](https://github.com/OpenHands/software-agent-sdk/pull/1614) and [async hooks](https://github.com/OpenHands/software-agent-sdk/pull/1849), Astro [an O(n²) memory fix](https://github.com/withastro/astro/pull/14973), Sakana AI's ShinkaEvolve [keep code fences inside a rewrite](https://github.com/SakanaAI/ShinkaEvolve/pull/240), Drums [a queue jam when a client gives up](https://github.com/Drums-Labs/drumsd/pull/43), [mem0](https://github.com/mem0ai/mem0/pull/4886), LangChain's [deepagentsjs](https://github.com/langchain-ai/deepagentsjs/pull/541), [superglue](https://github.com/superglue-ai/superglue/pull/679).
 
-29 pull requests merged across 12 outside repos. [See them all](https://github.com/search?q=author%3Aixchio+type%3Apr+is%3Amerged+-user%3Aixchio+-user%3Avibeixchio&type=pullrequests)
+Produced with Python, Rust, TypeScript, Go, Docker, Postgres, LangGraph and MCP.
 
-- **OpenHands**, 11 merged: [file locking for the event log](https://github.com/OpenHands/software-agent-sdk/pull/1614), [async hooks](https://github.com/OpenHands/software-agent-sdk/pull/1849), [an MCP tool schema fix](https://github.com/OpenHands/software-agent-sdk/pull/4011)
-- **Sakana AI's ShinkaEvolve**, 5 merged: [keep code fences inside a full rewrite](https://github.com/SakanaAI/ShinkaEvolve/pull/240)
-- **Drums**, 5 merged: [a queue jam when a client gives up](https://github.com/Drums-Labs/drumsd/pull/43)
-- **Astro**, 2 merged: [an O(n²) memory fix](https://github.com/withastro/astro/pull/14973), [a CSS double-bundling fix](https://github.com/withastro/astro/pull/15017)
-- Also [mem0](https://github.com/mem0ai/mem0/pull/4886), [LangChain's deepagentsjs](https://github.com/langchain-ai/deepagentsjs/pull/541) and [superglue](https://github.com/superglue-ai/superglue/pull/679)
-
-## At work
-
-As founding AI engineer at QubicSquare I took model routing failures from 15% to under 2%, with failover across OpenAI, Anthropic, Groq and Ollama.
-
-**I mostly use** Python, Rust, TypeScript, Go, Docker, Postgres, LangGraph and MCP.
+<p align="center"><a href="https://ixchio.site"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/foot-m.svg"><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/foot.svg" width="100%" alt="Next episode: your team? ixchio.site"></picture></a></p>
