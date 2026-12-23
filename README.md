@@ -1,4 +1,4 @@
-<p align="center"><a href="https://ixchio.site"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/hero-m.svg"><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/hero.svg" width="100%" alt="A 13 second anime opening. ixchio: I build the tools that make AI agents safe to run."></picture></a></p>
+<p align="center"><a href="https://ixchio.site"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/opening-m.svg"><img src="https://raw.githubusercontent.com/ixchio/ixchio/main/assets/opening.svg" width="100%" alt="A manga page catches fire and turns into an anime opening. ixchio: I build the tools that make AI agents safe to run."></picture></a></p>
 
 ### Aman, AI agent engineer
 
